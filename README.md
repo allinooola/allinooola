@@ -50,7 +50,7 @@ This profile is my space to document my journey through hands-on labs, forensic 
 ---
 
 <p align="center">
-  <sub>Building, investigating, learning, and improving — one project at a time.</sub>
+  <sub>Building, investigating, learning, and improving.</sub>
 </p>
 
 <p align="center">
