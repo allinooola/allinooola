@@ -29,9 +29,12 @@ This profile is my space to document my journey through hands-on labs, forensic 
 
 | Category | Technologies |
 |---|---|
-| Programming | Python · C# |
-| Backend & Data | SQL · REST APIs |
+| Programming | C# · Java · Python · PHP · JavaScript |
+| Web Development | HTML5 · CSS3 |
+| UI Development | XAML · .NET MAUI |
+| Databases | SQL · MySQL · SQLite |
 | Version Control | Git · GitHub |
+|Backend | REST APIs
 | Security | Digital Forensics · Incident Response |
 
 ## Currently Learning
