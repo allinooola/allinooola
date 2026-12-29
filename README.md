@@ -1,58 +1,58 @@
-<h1 align="center">Olá! Eu sou a Lara 👋</h1>
+# Hi, I'm Lara! 👋
+
 <p align="center">
-  <img src="https://media.giphy.com/media/l0Exk8EUzSLsrErEQ/giphy.gif" width="150" alt="Coding gif"/>
+  <strong>Cybersecurity | Digital Forensics | Incident Response Engineering</strong>
+  <br>
+  <sub>Digital Forensics Intern · Security Tool Development · DFIR</sub>
 </p>
 
 ---
 
-## 🏫 Sobre mim
-Estudante de **Análise e Desenvolvimento de Sistemas** na PUCPR e Técnica em Desenvolvimento de Sistemas na ETEC, atuo como instrutora de inglês na **Wizard by Pearson**. Sou apaixonada por programação, tecnologia e escrita criativa, sempre buscando desenvolver soluções inovadoras e expandir minhas habilidades.
+## About Me
+
+I'm a cybersecurity professional in development, currently working as a **Digital Forensics Intern at Vivo**, contributing to the development of applications for Incident Response.
+
+My interests lie at the intersection of digital investigations and software engineering. I enjoy understanding how security incidents are investigated and building tools and automations that support these processes.
+
+This profile is my space to document my journey through hands-on labs, forensic investigations, security tools, and technical projects.
+
+## Focus Areas
+
+- **Digital Forensics & Incident Response (DFIR)**
+- Incident Response Engineering
+- Security Tool Development
+- Threat Hunting & Log Analysis
+- Security Automation
+- Backend Development for Cybersecurity
+
+## Technologies & Tools
+
+| Category | Technologies |
+|---|---|
+| Programming | Python · C# |
+| Backend & Data | SQL · REST APIs |
+| Version Control | Git · GitHub |
+| Security | Digital Forensics · Incident Response |
+
+## Currently Learning
+
+- Windows Forensic Artifacts
+- DFIR Methodologies & Workflows
+- Incident Response Automation
+- Python for Digital Forensics
+- Security Tool Architecture
+
+## Languages
+
+- Portuguese — Native
+- English — Fluent
 
 ---
-
-## 💻 Habilidades Técnicas
 
 <p align="center">
-
-### Programação
-<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white"/> 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> 
-<img src="https://img.shields.io/badge/POO-FF6F61?style=for-the-badge"/> 
-
-### Banco de Dados
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/> 
-<img src="https://img.shields.io/badge/Modelagem_de_Dados-6C3483?style=for-the-badge"/> 
-
-### Versionamento & Metodologias
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/> 
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> 
-<img src="https://img.shields.io/badge/Scrum-007ACC?style=for-the-badge"/> 
-
-### Ferramentas de Produtividade
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/> 
-<img src="https://img.shields.io/badge/Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white"/> 
-<img src="https://img.shields.io/badge/PowerPoint-D24726?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white"/> 
-
+  <sub>Building, investigating, learning, and improving — one project at a time.</sub>
 </p>
 
----
-
-## 🌐 Idiomas
 <p align="center">
-<img src="https://img.shields.io/badge/Inglês-C1_Advanced-007ACC?style=for-the-badge"/> 
-<img src="https://img.shields.io/badge/Espanhol-Básico-F7DC6F?style=for-the-badge"/> 
+  <sub>All published labs use independent environments and public or synthetic datasets. No confidential employer information or proprietary materials are shared.</sub>
 </p>
-
-> 🏆 Inglês avançado bilíngue – uso diário no ensino, leitura, escrita e comunicação.
-
----
-
-## ⚡ Gifs que me definem
-<p align="center">
-<img src="https://media.giphy.com/media/l0Exk8EUzSLsrErEQ/giphy.gif" width="150" alt="Coding gif"/>
-<img src="https://media.giphy.com/media/xT9IgIc0lryrxvqVGM/giphy.gif" width="150" alt="Writing gif"/>
-<img src="https://media.giphy.com/media/3o6ZtaO9BZHcOjmErm/giphy.gif" width="150" alt="Biking gif"/>
-</p>
-
----
-
