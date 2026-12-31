@@ -10,7 +10,7 @@
 
 ## About Me
 
-I'm a cybersecurity professional in development, currently working as a **Digital Forensics Intern at Telefónica(Vivo)**, contributing to the development of applications for Incident Response.
+I'm a cybersecurity professional in development, currently working as a **Digital Forensics Intern at Telefónica (Vivo)**, contributing to the development of applications for Incident Response.
 
 My interests lie at the intersection of digital investigations and software engineering. I enjoy understanding how security incidents are investigated and building tools and automations that support these processes.
 
